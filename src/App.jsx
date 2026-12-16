@@ -11,7 +11,6 @@ import Profile from './pages/Profile.jsx'
 import { initialTasks } from './data/dummyTasks.js'
 import { employee } from './data/dummyEmployee.js'
 import { ClipboardList, Clock3, CircleCheck, CircleX } from 'lucide-react'
-
 const TASKS_KEY = 'inspetto_tasks'
 const SESSION_KEY = 'inspetto_session'
 
